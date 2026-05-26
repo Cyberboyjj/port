@@ -34,6 +34,13 @@ function TikTokIcon({ className = "" }: { className?: string }) {
   );
 }
 
+import workCyberoo from "@/assets/work-cyberoo.jpg";
+import workLanding from "@/assets/work-landing.jpg";
+import workApi from "@/assets/work-api.jpg";
+import workDashboard from "@/assets/work-dashboard.jpg";
+import workBot from "@/assets/work-bot.jpg";
+import workShop from "@/assets/work-shop.jpg";
+
 type Work = {
   title: string;
   category: string;
