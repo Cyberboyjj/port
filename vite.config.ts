@@ -6,10 +6,15 @@
 // You can pass additional config via defineConfig({ vite: { ... } }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
-// Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
-// @cloudflare/vite-plugin builds from this — wrangler.jsonc main alone is insufficient.
+const isVercel = process.env.VERCEL === "1";
+
 export default defineConfig({
+  cloudflare: isVercel ? false : undefined,
   tanstackStart: {
-    server: { entry: "server" },
+    server: {
+      entry: "server",
+      ...(isVercel ? { preset: "vercel-edge" } : {}),
+    },
+    ...(isVercel ? { prerender: { routes: ["/"] } } : {}),
   },
 });
