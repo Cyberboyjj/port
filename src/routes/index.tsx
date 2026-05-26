@@ -34,6 +34,13 @@ function TikTokIcon({ className = "" }: { className?: string }) {
   );
 }
 
+import workCyberoo from "@/assets/work-cyberoo.jpg";
+import workLanding from "@/assets/work-landing.jpg";
+import workApi from "@/assets/work-api.jpg";
+import workDashboard from "@/assets/work-dashboard.jpg";
+import workBot from "@/assets/work-bot.jpg";
+import workShop from "@/assets/work-shop.jpg";
+
 type Work = {
   title: string;
   category: string;
@@ -51,7 +58,7 @@ const works: Work[] = [
     description: "Short-form tech & dev content series shared with the Cyberoo audience on TikTok — building, breaking and explaining code in public.",
     stack: ["Content", "Tutorials", "Branding"],
     reference: TIKTOK,
-    cover: "linear-gradient(135deg, oklch(0.55 0.22 320), oklch(0.65 0.2 250))",
+    cover: workCyberoo,
     year: "Ongoing",
   },
   {
@@ -60,7 +67,7 @@ const works: Work[] = [
     description: "Responsive marketing site with smooth scroll, WhatsApp lead capture and SEO-ready meta — built for fast load on mobile networks.",
     stack: ["React", "Tailwind", "Vercel"],
     reference: WHATSAPP,
-    cover: "linear-gradient(135deg, oklch(0.78 0.18 160), oklch(0.7 0.18 190))",
+    cover: workLanding,
     year: "2025",
   },
   {
@@ -69,7 +76,7 @@ const works: Work[] = [
     description: "Node/Express API with JWT auth, role-based access, PostgreSQL schema and rate limiting — deployed and monitored in production.",
     stack: ["Node.js", "Express", "PostgreSQL"],
     reference: WHATSAPP,
-    cover: "linear-gradient(135deg, oklch(0.65 0.22 25), oklch(0.7 0.2 50))",
+    cover: workApi,
     year: "2025",
   },
   {
@@ -78,7 +85,7 @@ const works: Work[] = [
     description: "Internal tool with charts, CRUD tables, CSV export and protected routes — connected to a Supabase backend with row-level security.",
     stack: ["Next.js", "Supabase", "TypeScript"],
     reference: WHATSAPP,
-    cover: "linear-gradient(135deg, oklch(0.7 0.18 280), oklch(0.6 0.22 320))",
+    cover: workDashboard,
     year: "2025",
   },
   {
@@ -87,7 +94,7 @@ const works: Work[] = [
     description: "Custom automation that captures website leads, formats them and forwards directly to a WhatsApp business inbox in real time.",
     stack: ["Node.js", "Webhooks", "WhatsApp API"],
     reference: WHATSAPP,
-    cover: "linear-gradient(135deg, oklch(0.72 0.17 150), oklch(0.78 0.16 190))",
+    cover: workBot,
     year: "2024",
   },
   {
@@ -96,7 +103,7 @@ const works: Work[] = [
     description: "Product catalog, cart and Stripe checkout flow with order emails and an admin order view — built mobile-first.",
     stack: ["React", "Stripe", "Node.js"],
     reference: WHATSAPP,
-    cover: "linear-gradient(135deg, oklch(0.75 0.18 50), oklch(0.7 0.2 25))",
+    cover: workShop,
     year: "2024",
   },
 ];
@@ -216,7 +223,8 @@ function Index() {
             <a key={w.title} href={w.reference} target="_blank" rel="noreferrer"
               className="group relative overflow-hidden rounded-2xl border border-border bg-card/60 backdrop-blur transition hover:border-primary hover:-translate-y-1">
               <div className="relative aspect-[16/10] overflow-hidden">
-                <div className="absolute inset-0 transition group-hover:scale-110" style={{ background: w.cover }} />
+                <img src={w.cover} alt={`${w.title} preview`} loading="lazy" width={1280} height={800}
+                  className="absolute inset-0 size-full object-cover transition duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-gradient-to-t from-card/90 via-card/20 to-transparent" />
                 <span className="absolute top-3 left-3 rounded-full bg-background/70 px-2.5 py-1 text-[10px] font-mono uppercase tracking-wider text-foreground backdrop-blur">
                   {w.category}
