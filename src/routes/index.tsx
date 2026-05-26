@@ -223,7 +223,8 @@ function Index() {
             <a key={w.title} href={w.reference} target="_blank" rel="noreferrer"
               className="group relative overflow-hidden rounded-2xl border border-border bg-card/60 backdrop-blur transition hover:border-primary hover:-translate-y-1">
               <div className="relative aspect-[16/10] overflow-hidden">
-                <div className="absolute inset-0 transition group-hover:scale-110" style={{ background: w.cover }} />
+                <img src={w.cover} alt={`${w.title} preview`} loading="lazy" width={1280} height={800}
+                  className="absolute inset-0 size-full object-cover transition duration-500 group-hover:scale-110" />
                 <div className="absolute inset-0 bg-gradient-to-t from-card/90 via-card/20 to-transparent" />
                 <span className="absolute top-3 left-3 rounded-full bg-background/70 px-2.5 py-1 text-[10px] font-mono uppercase tracking-wider text-foreground backdrop-blur">
                   {w.category}
