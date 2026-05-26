@@ -76,7 +76,7 @@ const works: Work[] = [
     description: "Node/Express API with JWT auth, role-based access, PostgreSQL schema and rate limiting — deployed and monitored in production.",
     stack: ["Node.js", "Express", "PostgreSQL"],
     reference: WHATSAPP,
-    cover: "linear-gradient(135deg, oklch(0.65 0.22 25), oklch(0.7 0.2 50))",
+    cover: workApi,
     year: "2025",
   },
   {
