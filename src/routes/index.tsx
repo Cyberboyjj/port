@@ -103,7 +103,7 @@ const works: Work[] = [
     description: "Product catalog, cart and Stripe checkout flow with order emails and an admin order view — built mobile-first.",
     stack: ["React", "Stripe", "Node.js"],
     reference: WHATSAPP,
-    cover: "linear-gradient(135deg, oklch(0.75 0.18 50), oklch(0.7 0.2 25))",
+    cover: workShop,
     year: "2024",
   },
 ];
