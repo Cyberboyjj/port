@@ -94,7 +94,7 @@ const works: Work[] = [
     description: "Custom automation that captures website leads, formats them and forwards directly to a WhatsApp business inbox in real time.",
     stack: ["Node.js", "Webhooks", "WhatsApp API"],
     reference: WHATSAPP,
-    cover: "linear-gradient(135deg, oklch(0.72 0.17 150), oklch(0.78 0.16 190))",
+    cover: workBot,
     year: "2024",
   },
   {
