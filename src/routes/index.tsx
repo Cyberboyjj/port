@@ -85,7 +85,7 @@ const works: Work[] = [
     description: "Internal tool with charts, CRUD tables, CSV export and protected routes — connected to a Supabase backend with row-level security.",
     stack: ["Next.js", "Supabase", "TypeScript"],
     reference: WHATSAPP,
-    cover: "linear-gradient(135deg, oklch(0.7 0.18 280), oklch(0.6 0.22 320))",
+    cover: workDashboard,
     year: "2025",
   },
   {
