@@ -58,7 +58,7 @@ const works: Work[] = [
     description: "Short-form tech & dev content series shared with the Cyberoo audience on TikTok — building, breaking and explaining code in public.",
     stack: ["Content", "Tutorials", "Branding"],
     reference: TIKTOK,
-    cover: "linear-gradient(135deg, oklch(0.55 0.22 320), oklch(0.65 0.2 250))",
+    cover: workCyberoo,
     year: "Ongoing",
   },
   {
