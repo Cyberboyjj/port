@@ -15,5 +15,6 @@ export default defineConfig({
       entry: "server",
       ...(isVercel ? { preset: "vercel-edge" } : {}),
     },
+    ...(isVercel ? { prerender: { routes: ["/"] } } : {}),
   },
 });
