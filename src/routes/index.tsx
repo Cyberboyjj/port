@@ -67,7 +67,7 @@ const works: Work[] = [
     description: "Responsive marketing site with smooth scroll, WhatsApp lead capture and SEO-ready meta — built for fast load on mobile networks.",
     stack: ["React", "Tailwind", "Vercel"],
     reference: WHATSAPP,
-    cover: "linear-gradient(135deg, oklch(0.78 0.18 160), oklch(0.7 0.18 190))",
+    cover: workLanding,
     year: "2025",
   },
   {
