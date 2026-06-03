@@ -8,9 +8,9 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "Julius Okpanachi — Full-Stack Developer & Website Maker" },
-      { name: "description", content: "Portfolio of Julius (Cyberoo) — full-stack developer building modern websites, web apps and back-end systems. Selected work, process and contact." },
-      { property: "og:title", content: "Julius Okpanachi — Full-Stack Developer" },
+      { title: "JJJ DEV — Websites, Bots & Automation" },
+      { name: "description", content: "JJJ DEV — full-stack developer building modern websites, bots and automation. Selected work, process and contact." },
+      { property: "og:title", content: "JJJ DEV — Websites, Bots & Automation" },
       { property: "og:description", content: "Front-end & back-end developer. Selected work, process and how to hire me." },
     ],
     links: [
@@ -40,6 +40,7 @@ import workApi from "@/assets/work-api.jpg";
 import workDashboard from "@/assets/work-dashboard.jpg";
 import workBot from "@/assets/work-bot.jpg";
 import workShop from "@/assets/work-shop.jpg";
+import brandLogo from "@/assets/jjj-favicon.png.asset.json";
 
 type Work = {
   title: string;
@@ -53,9 +54,9 @@ type Work = {
 
 const works: Work[] = [
   {
-    title: "Cyberoo Studio",
+    title: "JJJ DEV Studio",
     category: "Personal brand",
-    description: "Short-form tech & dev content series shared with the Cyberoo audience on TikTok — building, breaking and explaining code in public.",
+    description: "Short-form tech & dev content series shared with the JJJ DEV audience on TikTok — building, breaking and explaining code in public.",
     stack: ["Content", "Tutorials", "Branding"],
     reference: TIKTOK,
     cover: workCyberoo,
@@ -128,9 +129,8 @@ function Index() {
       <header className="sticky top-0 z-40 backdrop-blur-md bg-background/70 border-b border-border/50">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <a href="#top" className="flex items-center gap-2 font-mono text-sm">
-            <span className="size-2 rounded-full bg-primary shadow-[0_0_12px_var(--ring)]" />
-            <span className="text-muted-foreground">cyberoo</span>
-            <span className="text-foreground">/julius</span>
+            <img src={brandLogo.url} alt="JJJ DEV logo" width={28} height={28} className="size-7 rounded-md" />
+            <span className="font-display font-semibold tracking-tight text-foreground">JJJ DEV</span>
           </a>
           <nav className="hidden md:flex items-center gap-7 text-sm text-muted-foreground">
             <a href="#work" className="hover:text-foreground transition">Work</a>
@@ -157,9 +157,9 @@ function Index() {
           <span className="bg-[image:var(--gradient-accent)] bg-clip-text text-transparent">that actually ship.</span>
         </h1>
         <p className="mt-8 max-w-xl text-lg text-muted-foreground">
-          I'm Julius — a full-stack developer based in Nigeria. I design, code
-          and deploy fast, modern web apps end-to-end: front-end interfaces and
-          the back-end systems that power them.
+          I'm Julius of JJJ DEV — a full-stack developer based in Nigeria. I
+          design, code and deploy fast, modern web apps end-to-end: websites,
+          bots and the back-end systems that power them.
         </p>
 
         <div className="mt-10 flex flex-wrap gap-3">
@@ -364,7 +364,7 @@ function Index() {
 
       <footer className="border-t border-border">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-3 px-6 py-8 text-sm text-muted-foreground sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} Julius Okpanachi · Built by Cyberoo</p>
+          <p>© {new Date().getFullYear()} Julius Okpanachi · Built by JJJ DEV</p>
           <div className="flex items-center gap-4 font-mono">
             <a href={`tel:+2349065296638`} className="hover:text-primary transition">{PHONE_DISPLAY}</a>
             <a href={FACEBOOK} target="_blank" rel="noreferrer" className="hover:text-primary transition">Facebook</a>
