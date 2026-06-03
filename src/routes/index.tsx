@@ -157,9 +157,9 @@ function Index() {
           <span className="bg-[image:var(--gradient-accent)] bg-clip-text text-transparent">that actually ship.</span>
         </h1>
         <p className="mt-8 max-w-xl text-lg text-muted-foreground">
-          I'm Julius — a full-stack developer based in Nigeria. I design, code
-          and deploy fast, modern web apps end-to-end: front-end interfaces and
-          the back-end systems that power them.
+          I'm Julius of JJJ DEV — a full-stack developer based in Nigeria. I
+          design, code and deploy fast, modern web apps end-to-end: websites,
+          bots and the back-end systems that power them.
         </p>
 
         <div className="mt-10 flex flex-wrap gap-3">
