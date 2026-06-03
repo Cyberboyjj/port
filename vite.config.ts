@@ -11,10 +11,14 @@ const isVercel = process.env.VERCEL === "1";
 export default defineConfig({
   cloudflare: isVercel ? false : undefined,
   tanstackStart: {
-    server: {
-      entry: "server",
-      ...(isVercel ? { preset: "vercel-edge" } : {}),
-    },
-    ...(isVercel ? { prerender: { routes: ["/"] } } : {}),
+    server: { entry: "server" },
+    ...(isVercel
+      ? {
+          spa: {
+            enabled: true,
+            prerender: { outputPath: "/index.html", crawlLinks: true },
+          },
+        }
+      : {}),
   },
 });
