@@ -40,6 +40,7 @@ import workApi from "@/assets/work-api.jpg";
 import workDashboard from "@/assets/work-dashboard.jpg";
 import workBot from "@/assets/work-bot.jpg";
 import workShop from "@/assets/work-shop.jpg";
+import brandLogo from "@/assets/jjj-favicon.png.asset.json";
 
 type Work = {
   title: string;
