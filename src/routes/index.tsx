@@ -364,7 +364,7 @@ function Index() {
 
       <footer className="border-t border-border">
         <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-3 px-6 py-8 text-sm text-muted-foreground sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} Julius Okpanachi · Built by Cyberoo</p>
+          <p>© {new Date().getFullYear()} Julius Okpanachi · Built by JJJ DEV</p>
           <div className="flex items-center gap-4 font-mono">
             <a href={`tel:+2349065296638`} className="hover:text-primary transition">{PHONE_DISPLAY}</a>
             <a href={FACEBOOK} target="_blank" rel="noreferrer" className="hover:text-primary transition">Facebook</a>
