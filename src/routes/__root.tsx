@@ -9,6 +9,8 @@ import {
 } from "@tanstack/react-router";
 
 import appCss from "../styles.css?url";
+import favicon from "@/assets/jjj-favicon.png.asset.json";
+import logo from "@/assets/jjj-dev-logo.jpg.asset.json";
 
 function NotFoundComponent() {
   return (
@@ -72,20 +74,23 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "JJJ DEV — Websites, Bots & Automation" },
+      { name: "description", content: "JJJ DEV — full-stack developer building modern websites, bots and automation. Front-end & back-end." },
+      { name: "author", content: "JJJ DEV" },
+      { property: "og:title", content: "JJJ DEV — Websites, Bots & Automation" },
+      { property: "og:description", content: "Full-stack developer building modern websites, bots and automation." },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { property: "og:image", content: logo.url },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: logo.url },
     ],
     links: [
       {
         rel: "stylesheet",
         href: appCss,
       },
+      { rel: "icon", type: "image/png", href: favicon.url },
+      { rel: "apple-touch-icon", href: favicon.url },
     ],
   }),
   shellComponent: RootShell,
