@@ -54,9 +54,9 @@ type Work = {
 
 const works: Work[] = [
   {
-    title: "Cyberoo Studio",
+    title: "JJJ DEV Studio",
     category: "Personal brand",
-    description: "Short-form tech & dev content series shared with the Cyberoo audience on TikTok — building, breaking and explaining code in public.",
+    description: "Short-form tech & dev content series shared with the JJJ DEV audience on TikTok — building, breaking and explaining code in public.",
     stack: ["Content", "Tutorials", "Branding"],
     reference: TIKTOK,
     cover: workCyberoo,
