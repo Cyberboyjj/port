@@ -8,9 +8,9 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "Julius Okpanachi — Full-Stack Developer & Website Maker" },
-      { name: "description", content: "Portfolio of Julius (Cyberoo) — full-stack developer building modern websites, web apps and back-end systems. Selected work, process and contact." },
-      { property: "og:title", content: "Julius Okpanachi — Full-Stack Developer" },
+      { title: "JJJ DEV — Websites, Bots & Automation" },
+      { name: "description", content: "JJJ DEV — full-stack developer building modern websites, bots and automation. Selected work, process and contact." },
+      { property: "og:title", content: "JJJ DEV — Websites, Bots & Automation" },
       { property: "og:description", content: "Front-end & back-end developer. Selected work, process and how to hire me." },
     ],
     links: [
