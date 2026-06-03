@@ -129,9 +129,8 @@ function Index() {
       <header className="sticky top-0 z-40 backdrop-blur-md bg-background/70 border-b border-border/50">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <a href="#top" className="flex items-center gap-2 font-mono text-sm">
-            <span className="size-2 rounded-full bg-primary shadow-[0_0_12px_var(--ring)]" />
-            <span className="text-muted-foreground">cyberoo</span>
-            <span className="text-foreground">/julius</span>
+            <img src={brandLogo.url} alt="JJJ DEV logo" width={28} height={28} className="size-7 rounded-md" />
+            <span className="font-display font-semibold tracking-tight text-foreground">JJJ DEV</span>
           </a>
           <nav className="hidden md:flex items-center gap-7 text-sm text-muted-foreground">
             <a href="#work" className="hover:text-foreground transition">Work</a>
